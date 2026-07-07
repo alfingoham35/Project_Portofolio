@@ -15,3 +15,5 @@ Portfolio ini dibuat sebagai Project-Based Portfolio yang bertujuan untuk menunj
 3. Mampu melakukan Exploratory Data Analysis (EDA) untuk menemukan pola dan tren pada data penjualan mobil.
 
 Link Dataset --> https://www.kaggle.com/datasets/missionjee/car-sales-report/data
+
+Note : File pptx merupakan file berisi penjelasan lengkap dataset dan analysis
